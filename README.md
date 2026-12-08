@@ -72,6 +72,25 @@ filters and effects. The live monitor shows DSP load and the active decoder. Put
 Tested on a New Nintendo 3DS with Luma3DS. The library includes the firmware;
 see [BUILDING.md](docs/BUILDING.md) if you want to change it.
 
+## Projects using OpenDSP
+
+- [Banjo-Kazooie Recompiled 3D](https://github.com/oneup03/BanjoRecomp3D)
+- [Banjo-Tooie 3D](https://github.com/oneup03/Tooie3D)
+- [CE-Lite](https://github.com/ponuno/CE-Lite)
+- [Conker3DSRecomp](https://github.com/Raihwy3/Conker3DSRecomp)
+- [CTGP-7 Mod Manager](https://github.com/Team-BrewSearch/CTGP-7-Mod-Manager)
+- [DELTARUNE 3DS](https://github.com/LinkTroisUn/DELTARUNE-3DS)
+- [Donkey Kong 64: ReKongpiled 3D](https://github.com/oneup03/Donkey-Kong-64-3D)
+- [DuskLight 3DS](https://github.com/EstebanPdN/dusklight-3ds)
+- [Eyes of Gold](https://github.com/Raihwy3/eyes-of-gold)
+- [Goemon 64: Recompiled 3D](https://github.com/oneup03/Goemon64Recomp3D)
+- [GothicN3DS](https://github.com/ponuno/GothicN3DS)
+- [RT64 for 3DS](https://github.com/oneup03/rt64-3ds)
+- [SRN3DS](https://github.com/ponuno/SRN3DS)
+- [ThieviusCTR](https://github.com/Raihwy3/ThieviusCTR)
+- [Touhou 6 for 3DS](https://github.com/Faveing2/th06-3ds-native)
+- [WoW3DS](https://github.com/ponuno/WoW3DS)
+
 ## License
 
 BSD 2-Clause. Include the copyright notice and license text when distributing OpenDSP.
