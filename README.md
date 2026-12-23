@@ -76,8 +76,10 @@ see [BUILDING.md](docs/BUILDING.md) if you want to change it.
 
 - [Banjo-Kazooie Recompiled 3D](https://github.com/oneup03/BanjoRecomp3D)
 - [Banjo-Tooie 3D](https://github.com/oneup03/Tooie3D)
+- [BS Detective Club: The Past That Disappeared in the Snow](https://github.com/oneup03/PastDisappearedInSnow)
 - [Cadillacs & Dinosaurs Recomp](https://github.com/Yagami-Murakami/Cadillacs-Dinosaurs-Old3DS)
 - [CE-Lite](https://github.com/ponuno/CE-Lite)
+- [Chase H.Q. II for 3DS](https://github.com/MercuryUwU/chase-hq-2-3ds)
 - [Cloud3DS](https://github.com/venomshine/Cloud3DS)
 - [Conker3DSRecomp](https://github.com/Raihwy3/Conker3DSRecomp)
 - [CTGP-7 Mod Manager](https://github.com/Team-BrewSearch/CTGP-7-Mod-Manager)
@@ -89,6 +91,7 @@ see [BUILDING.md](docs/BUILDING.md) if you want to change it.
 - [GothicN3DS](https://github.com/ponuno/GothicN3DS)
 - [Metal Slug Native](https://github.com/Yagami-Murakami/MetalSlug-Old3DS)
 - [NSA](https://github.com/tinaut1986/NSA)
+- [P4PyriteCTR](https://github.com/Raihwy3/P4-Pyrite)
 - [reG2-3DS](https://github.com/reG2-project/reG2-3DS)
 - [RT64 for 3DS](https://github.com/oneup03/rt64-3ds)
 - [Ruggie Lib](https://github.com/3ds-engine/ruggie-lib)
